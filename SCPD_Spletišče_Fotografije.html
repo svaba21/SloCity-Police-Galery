@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SloCity Police Department</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Inter', sans-serif;
+    background:#0a0f1c;
+    color:white;
+    overflow:hidden;
+}
+
+/* LOGO */
+.logo{
+    position:fixed;
+    top:30px;
+    left:40px;
+    z-index:10;
+}
+
+.logo img{
+    height:90px;
+}
+
+/* SLIDES */
+.slideshow{
+    position:fixed;
+    width:100%;
+    height:100%;
+}
+
+.slide{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background-size:cover;
+    background-position:center;
+    opacity:0;
+    animation: slideAnim 25s infinite;
+    display:flex;
+    align-items:center;
+    padding-left:10%;
+}
+
+/* Background slike */
+.slide:nth-child(1){ background-image:url('https://i.postimg.cc/BQg5thVh/image.png'); animation-delay:0s;}
+.slide:nth-child(2){ background-image:url('https://i.postimg.cc/4NB8jNsk/image.png'); animation-delay:5s;}
+.slide:nth-child(3){ background-image:url('https://i.postimg.cc/C5pCn90P/image.png'); animation-delay:10s;}
+.slide:nth-child(4){ background-image:url('https://i.postimg.cc/x8PmJCt1/image.png'); animation-delay:15s;}
+.slide:nth-child(5){ background-image:url('https://i.postimg.cc/50Bggfs6/image.png'); animation-delay:20s;}
+
+@keyframes slideAnim{
+    0%{opacity:0; transform:scale(1);}
+    5%{opacity:1;}
+    20%{opacity:1; transform:scale(1.05);}
+    25%{opacity:0;}
+    100%{opacity:0;}
+}
+
+/* Dark overlay */
+.overlay{
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:linear-gradient(
+        120deg,
+        rgba(5, 10, 20, 0.753),
+        rgba(10, 25, 60, 0.774)
+    );
+    z-index:1;
+}
+
+/* GRID EFFECT */
+.grid{
+    position:fixed;
+    width:100%;
+    height:100%;
+    background-image:
+        linear-gradient(rgba(255,255,255,0.03) 1px, transparent 0.8px),
+        linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+    background-size:40px 40px;
+    z-index:2;
+    animation: moveGrid 20s linear infinite;
+}
+
+@keyframes moveGrid{
+    from{background-position:0 0, 0 0;}
+    to{background-position:40px 40px, 40px 40px;}
+}
+
+/* TEXT BOX */
+.text-box{
+    .text-box{
+    max-width:600px;
+    z-index:5;
+    padding:40px 60px;
+    background:rgba(15,25,50,0.55);
+    backdrop-filter:blur(15px);
+    border-radius:20px;
+    border:1px solid rgba(3, 6, 8, 0.25);
+    box-shadow:0 0 50px rgba(0,120,255,0.15);
+}
+}
+
+.slide:nth-child(1) .text-box{ animation-delay:0s;}
+.slide:nth-child(2) .text-box{ animation-delay:5s;}
+.slide:nth-child(3) .text-box{ animation-delay:10s;}
+.slide:nth-child(4) .text-box{ animation-delay:15s;}
+.slide:nth-child(5) .text-box{ animation-delay:20s;}
+
+@keyframes textFade{
+    0%{opacity:0; transform:translateY(40px);}
+    5%{opacity:1; transform:translateY(0);}
+    20%{opacity:1;}
+    25%{opacity:0;}
+    100%{opacity:0;}
+}
+
+.text-box h1{
+    font-size:90px;
+    font-weight:800;
+    margin-bottom:20px;
+    color:#3ea5ff;
+    text-shadow: 0 0 20px rgba(76, 164, 247, 0.726);
+}
+
+.text-box p{
+    font-size:26px;
+    line-height:1.6;
+    opacity:1;
+    text-shadow: 0 0 10px rgb(255, 255, 255);
+}
+
+/* Responsive */
+@media(max-width:768px){
+    .text-box h1{font-size:32px;}
+    .text-box p{font-size:16px;}
+    .logo img{height:45px;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="logo">
+    <img src="https://i.postimg.cc/sf8dqccq/SCPD-Logotip-Z-Besedilom-Police.png" alt="SloCity Police Logo">
+</div>
+
+<div class="slideshow">
+
+    <div class="slide">
+        <div class="text-box">
+            <h1>AVTORITETA</h1>
+            <p>Delujemo na visokem nivoju avtoritetnosti. Predani smo enakemu cilju - pomagati ljudem!</p>
+        </div>
+    </div>
+
+    <div class="slide">
+        <div class="text-box">
+            <h1>ODGOVORNOST</h1>
+            <p>Vsako dejanje ima težo. Vsaka odločitev ima posledico. Stojimo za svojim delom.</p>
+        </div>
+    </div>
+
+    <div class="slide">
+        <div class="text-box">
+            <h1>STROKOVNOST</h1>
+            <p>Usposabljanje. Izkušnje. Neprestano izboljševanje operativne pripravljenosti.</p>
+        </div>
+    </div>
+
+    <div class="slide">
+        <div class="text-box">
+            <h1>ZA VARNOST</h1>
+            <p>Naša prioriteta je zaščita prebivalcev in vzdrževanje javnega reda.</p>
+        </div>
+    </div>
+
+    <div class="slide">
+        <div class="text-box">
+            <h1>JOIN US NOW!</h1>
+            <p>Ne odlašaj! Pridruži se SloCity Police in postani del modre enote - modre družine!</p>
+        </div>
+    </div>
+
+</div>
+
+<div class="overlay"></div>
+<div class="grid"></div>
+
+</body>
+</html>
